@@ -1,4 +1,4 @@
-Drafts of the epic "Configuration, wiring and CLI" and its issues, rewritten on 2026-12-02. Format: [`index.md`](./index.md), section "How to enter the issues".
+Drafts of the epic "Configuration, wiring and CLI" and its issues, rewritten on 2026-12-10 for RUN-11 (issue #8). Format: [`index.md`](./index.md), section "How to enter the issues".
 
 ---
 
@@ -162,8 +162,8 @@ An Operator needs to rebuild a Project after a change, and to test a Source befo
 ## Done when
 
 - [ ] `rebuild <project>` starts a Rebuild of every entity, and shows its progress as APP-4 does.
-- [ ] `source test <project> <source>` prints Reachable, Throttled with the point in time, Unauthorized or Unavailable.
-- [ ] Each command gives the exit codes of DEC-11, and `index` gives the exit code of DEC-11 for `AlreadyActive`.
+- [ ] `source test <project> <source>` prints Reachable, Throttled with the point in time, Unauthorized or Unavailable. For `UnknownSource`, it writes a warning to stderr that names the Project id and the Source id.
+- [ ] Each command gives the exit codes of DEC-11, and `index` gives the exit code of DEC-11 for `AlreadyActive`. `source test` gives the exit code of a usage or configuration error for `UnknownSource`, and `driving/cli/README.md`, section "Exit codes", records it.
 - [ ] The output names the Source and holds no token.
 
 ## Not included
@@ -173,7 +173,7 @@ An Operator needs to rebuild a Project after a change, and to test a Source befo
 
 ---
 
-To enter. Parent: "Configuration, wiring and CLI". Label: `feature`. Milestone: `v1.0`. Blocked by: APP-4, DEC-11.
+To enter. Parent: "Configuration, wiring and CLI". Label: `feature`. Milestone: `v1.0`. Blocked by: APP-4, DEC-11, RUN-11. Changed on 2026-12-10: RUN-11 adds the outcome `UnknownSource` to `TestSourceResult`, and `source test` must map it (ADR 0007, section "Consequences").
 
 ---
 
@@ -308,4 +308,4 @@ The commands of APP-6 must reach the use cases of `core`, the gix indexer and th
 
 ---
 
-To enter. Parent: "Configuration, wiring and CLI". Label: `task`. Milestone: `v1.0`. Blocked by: APP-6, APP-9, RUN-7, RUN-11.
+To enter. Parent: "Configuration, wiring and CLI". Label: `task`. Milestone: `v1.0`. Blocked by: APP-6, APP-9, RUN-7. Changed on 2026-12-10: RUN-11 blocks APP-6, so APP-11 no longer lists RUN-11.

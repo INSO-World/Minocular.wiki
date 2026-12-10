@@ -1,4 +1,4 @@
-Drafts of the epic "Indexing Run and Rebuild in core" and its issues, rewritten on 2026-12-02 and changed on 2026-12-07 after pull request #13 (issue #7). Format: `index.md` of `issue-drafts.zip`, section "How to enter the issues".
+Drafts of the epic "Indexing Run and Rebuild in core" and its issues, rewritten on 2026-12-02, changed on 2026-12-07 after pull request #13 (issue #7) and changed on 2026-12-10 for RUN-11 (issue #8). Format: `index.md` of `issue-drafts.zip`, section "How to enter the issues".
 
 ---
 
@@ -312,26 +312,32 @@ To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Mileston
 
 # RUN-11: Test the connection of a Source
 
-An Operator wants to know whether a Source is reachable before a run of hours starts. `TestSource` asks the port of the Source kind and returns `Reachable` or a Call outcome.
+An Operator wants to know whether a Source is reachable before an Indexing Run that takes hours starts. `core` has the inbound port `TestSource`, but no use case implements it.
 
 ## Done when
 
-- [ ] `TestSource` calls the connection test of the VCS, ITS or CI port of the Source.
-- [ ] `TestSource` returns `Reachable` or the Call outcome of the port unchanged.
-- [ ] A Source that no Project of `ProjectCatalog` holds throws an exception with the id of the Source.
+- [ ] `TestSource` calls the connection test of the Source port of the Source kind: `VcsSource`, `ItsSource` or `CiSource`. `TestSource` calls no other Source port.
+- [ ] When the Provider of the Source answers the connection test, `TestSource` returns `Reachable`.
+- [ ] When the Source port returns a Call outcome, `TestSource` returns `Failed` with the Call outcome unchanged: Throttled with the same point in time, Unauthorized or Unavailable. `TestSource` calls the Source port once. It does not wait when the Provider throttles it and does not retry an Unavailable Provider. The reactions in `indexing.md`, section "Reaction to a Call outcome", end or continue an Indexing Run, and `TestSource` starts none.
+- [ ] `TestSource` claims no Project and records nothing: no Fact, no Checkpoint, no run snapshot and no Run lease.
+- [ ] When `ProjectCatalog` holds no Project with the Project id of the `SourceRef`, or that Project holds no Source with the Source id of the `SourceRef`, `TestSource` throws nothing, calls no Source port and returns `UnknownSource` with the `SourceRef`. A Source id that only another Project holds is unknown.
+- [ ] An exception that the Source port throws reaches the caller of `TestSource` unchanged (ADR 0007, row 3).
+- [ ] `use-cases.md`, row "Test a Source's connection", records the decision on `UnknownSource`: an expected outcome of ADR 0007, row 1, because the Operator types the ids. The row also states that `TestSource` calls the Source port once.
 
 ## Not included
 
-- The CLI command (APP-6)
+- The command `source test` and the exit code of each result of `TestSource` (APP-6)
+- The `testConnection` of the git, GitHub ITS and GitLab ITS indexers (VCS-2, ITS-2, ITS-7)
 
 ## Start here
 
 - `use-cases.md`, row "Test a Source's connection"
-- ADR 0007, row 3
+- ADR 0007, rows 1 and 2
+- `RunStart.UnknownProject` in `StartIndexingRunUseCase`: the same case for `StartIndexingRun` (issue #7)
 
 ---
 
-Entered as #8. Blocked by: none.
+Entered as #8. Blocked by: none. Changed on 2026-12-10: a `SourceRef` that `ProjectCatalog` does not hold is the outcome `UnknownSource` and no exception, as `UnknownProject` of `StartIndexingRun` since issue #7. The criteria name both ids of the `SourceRef`, and `TestSource` neither waits nor retries.
 
 ---
 

@@ -164,7 +164,7 @@ The other sentences of a paragraph "To enter." are notes for the person who ente
 | RUN-8 | Compute the Links and the Mentions | feature | 2 | LEG-2 | RUN-15 | none |
 | RUN-9 | Count skipped items and compare the totals of the Provider | feature | 4 | RUN-13, RUN-16 | ITS-15, ITS-17 | DEC-17 |
 | RUN-10 | Run incrementally from the Checkpoints | feature | 4 | APP-3, RUN-13, DEC-2 | SHIP-7 | DEC-2 |
-| RUN-11 | Test the connection of a Source | feature | 1 | none | APP-11 | none |
+| RUN-11 | Test the connection of a Source | feature | 1 | none | APP-6 | none |
 | RUN-12 | Pick the value when two Facts compete | task | 2 | RUN-2, DEC-15 | ITS-15, ITS-17 | DEC-15 |
 | RUN-13 | Append Observed facts and "present, no" in an Indexing Run | feature | 3 | RUN-3, RUN-6, RUN-17 | RUN-9, RUN-10, VCS-10 | none |
 | RUN-14 | Rebuild at the end of an Indexing Run | feature | 3 | RUN-6, RUN-7, RUN-17 | VCS-10 | none |
@@ -184,12 +184,12 @@ The other sentences of a paragraph "To enter." are notes for the person who ente
 | APP-3 | Start and follow a run with the command index | feature | 1 | none | RUN-10, APP-4, APP-9, APP-10 | none |
 | APP-4 | Show the progress of the reading and of the Rebuild | feature | 2 | APP-3 | APP-6 | none |
 | APP-5 | Check the configuration against the store at the start of app | feature | 9 | STO-7, VCS-18 | SHIP-5 | DEC-3, DEC-4, DEC-5, DEC-6, DEC-9, DEC-10 |
-| APP-6 | Add the commands rebuild and source test | feature | 3 | APP-4, DEC-11 | APP-11 | DEC-11 |
+| APP-6 | Add the commands rebuild and source test | feature | 3 | APP-4, DEC-11, RUN-11 | APP-11 | DEC-11 |
 | APP-7 | Start an empty app with one command | task | 1 | none | APP-1, APP-8 | none |
 | APP-8 | Build the container image and start it with docker compose | task | 2 | APP-7 | VCS-15 | none |
 | APP-9 | Wire the command index with gix and SQLite | task | 4 | APP-1, APP-3, RUN-6, STO-2, VCS-2, VCS-3 | APP-11, VCS-10 | DEC-3, DEC-10 |
 | APP-10 | Print the skipped items, the totals and the token user | feature | 3 | APP-3, RUN-16 | SHIP-8 | DEC-17 |
-| APP-11 | Wire the commands rebuild and source test | task | 5 | APP-6, APP-9, RUN-7, RUN-11 | ITS-15, ITS-17 | DEC-3, DEC-10, DEC-11 |
+| APP-11 | Wire the commands rebuild and source test | task | 5 | APP-6, APP-9, RUN-7 | ITS-15, ITS-17 | DEC-3, DEC-10, DEC-11 |
 | VCS-1 | Build gix and call it from Kotlin | task | 1 | none | VCS-2, VCS-3, VCS-5, VCS-15 | none |
 | VCS-2 | List the Refs and test the connection | feature | 2 | VCS-1, VCS-14 | APP-9 | none |
 | VCS-3 | Walk the Commits of a Ref | feature | 2 | VCS-1, VCS-14, LEG-2 | APP-9, VCS-4, VCS-19 | none |
@@ -249,6 +249,8 @@ The drafts changed no code. Each row is owned by the issue in the last column. T
 | 7 | `Project` in `core` has no Ref selection, and the 23 queries read attributes that the entity classes lack. | APP-1, LEG-2, LEG-3 |
 | 8 | Without a token, GitLab answers HTTP 401 for Notes (REST), label events and state events, so row R4 fails for ITS-9 until SET-2 is done. | SET-2 |
 | 9 | `modules.md` forbids a config class before the property namespace and the meaning of a profile are settled, so every issue with a config class waits for DEC-10: APP-1, VCS-18 and SHIP-2. | DEC-10 |
+| 10 | CIS-1 and CIS-2 build the `CiSource` of GitHub and of GitLab, and neither names the `testConnection` that the port requires. VCS-2, ITS-2 and ITS-7 build the `testConnection` of the git, GitHub ITS and GitLab ITS indexers, so no issue proves what `source test` answers for a CI Source. Found on 2026-12-10 for RUN-11. | CIS-1, CIS-2 |
+| 11 | `driving/cli/README.md` records `index [--project <id>]`, `rebuild [--project <id>]` and `source test <source-id>` as a decision of the Product Owner of 2026-12-02. DEC-11 recommends `index <project>`, `rebuild <project>` and `source test <project> <source>`, and APP-3, APP-6, APP-9, APP-11, VCS-10 and SHIP-2 use that form. `TestSource` needs the Project id and the Source id, and no doc decides whether a Source id is unique across Projects, so `source test <source-id>` may not name one Source. Found on 2026-12-10 for RUN-11. | DEC-11 |
 
 ## Not in v1.0
 
