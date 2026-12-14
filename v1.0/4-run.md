@@ -1,4 +1,4 @@
-Drafts of the epic "Indexing Run and Rebuild in core" and its issues, rewritten on 2026-12-02, changed on 2026-12-07 after pull request #13 (issue #7) and changed on 2026-12-10 for RUN-11 (issue #8). Format: `index.md` of `issue-drafts.zip`, section "How to enter the issues".
+Drafts of the epic "Indexing Run and Rebuild in core" and its issues, rewritten on 2026-12-02, changed on 2026-12-07 after pull request #13 (issue #7), changed on 2026-12-10 for RUN-11 (issue #8) and changed on 2026-12-14 for the progress on GitHub and the key RUN-17. Format: [`index.md`](index), section "How to enter the issues".
 
 ---
 
@@ -14,7 +14,7 @@ Drafts of the epic "Indexing Run and Rebuild in core" and its issues, rewritten 
 
 ---
 
-Entered as #5. Sub-issues: RUN-1 to RUN-16 and RUN-18. The epic blocks no issue. Changed on 2026-12-07: RUN-17 is dropped. Pull request #13 builds its criteria in RUN-4, and `BatchTest` proves invariant 7 since the first commit. RUN-18 is new.
+Entered as #5. Sub-issues: RUN-1 to RUN-17. The epic blocks no issue. Changed on 2026-12-07: the first RUN-17 ("End an Indexing Run safely after a failure") is dropped. Pull request #13 builds its criteria in RUN-4, and `BatchTest` proves invariant 7 since the first commit. A new issue is added as RUN-18. Changed on 2026-12-14: the new issue takes the free key RUN-17.
 
 ---
 
@@ -42,7 +42,7 @@ Every store must derive one Fact identity for one Fact, so `core` computes the v
 
 ---
 
-Entered as #6. Blocked by: DEC-3.
+Entered as #6. Blocked by: DEC-3. Closed on 2026-12-09: pull request #14 is merged.
 
 ---
 
@@ -127,7 +127,7 @@ To enter. Parent: "Indexing Run and Rebuild in core". Label: `task`. Milestone: 
 - Observed facts and `present, no`. Until then, the run stores each Fact that a Source returns.
 - The Rebuild
 - Incremental runs (RUN-10). The run reads every Source in full within its Index window, in both Run modes.
-- The state failed of a Source kind in the run snapshot (RUN-18)
+- The state failed of a Source kind in the run snapshot (RUN-17)
 
 ## Start here
 
@@ -137,7 +137,7 @@ To enter. Parent: "Indexing Run and Rebuild in core". Label: `task`. Milestone: 
 
 ---
 
-Entered as #7. Replace the body of #7 with the text above. Changed on 2026-12-07: by decision of the Product Owner, pull request #13 also builds the failure path and the Run lease, which the old RUN-4 left to RUN-17.
+Entered as #7. Replace the body of #7 with the text above. Changed on 2026-12-07: by decision of the Product Owner, pull request #13 also builds the failure path and the Run lease, which the old RUN-4 left to the first RUN-17. Closed on 2026-12-09: pull request #13 is merged.
 
 ---
 
@@ -161,7 +161,7 @@ A Provider can throttle a run, reject the token or be unavailable. Until this is
 
 ---
 
-To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-6, DEC-8. Changed on 2026-12-07: RUN-17 is dropped, because RUN-4 builds the failure path and the Run lease. `indexing.md` holds the decision of DEC-8 since 2026-12-02. First comment:
+To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-6, DEC-8. Changed on 2026-12-07: the first RUN-17 is dropped, because RUN-4 builds the failure path and the Run lease. `indexing.md` holds the decision of DEC-8 since 2026-12-02. First comment:
 
 > `GET https://api.github.com/repos/octocat/Hello-World` with an invalid token answers HTTP 401 (2026-11-30T16:38Z).
 
@@ -191,7 +191,7 @@ An Indexing Run can take hours. An Operator needs a safe way to stop it.
 
 ---
 
-To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-4.
+Entered as #19 on 2026-12-14. Blocked by: RUN-4. #19 is not yet a sub-issue of #5.
 
 ---
 
@@ -337,7 +337,7 @@ An Operator wants to know whether a Source is reachable before an Indexing Run t
 
 ---
 
-Entered as #8. Blocked by: none. Changed on 2026-12-10: a `SourceRef` that `ProjectCatalog` does not hold is the outcome `UnknownSource` and no exception, as `UnknownProject` of `StartIndexingRun` since issue #7. The criteria name both ids of the `SourceRef`, and `TestSource` neither waits nor retries.
+Entered as #8. Blocked by: none. Changed on 2026-12-10: a `SourceRef` that `ProjectCatalog` does not hold is the outcome `UnknownSource` and no exception, as `UnknownProject` of `StartIndexingRun` since issue #7. The criteria name both ids of the `SourceRef`, and `TestSource` neither waits nor retries. Pull request #15 is merged on 2026-12-14; #8 is still open.
 
 ---
 
@@ -383,7 +383,7 @@ Until this issue, a run appends each Fact that a Source returns, so a second run
 
 ---
 
-To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-3, RUN-6. Changed on 2026-12-07: RUN-17 is dropped, because RUN-4 builds the end of a failed run.
+To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-3, RUN-6. Changed on 2026-12-07: the first RUN-17 is dropped, because RUN-4 builds the end of a failed run.
 
 ---
 
@@ -404,7 +404,7 @@ The queries read the projections, so each run ends with a Rebuild of the entitie
 
 ---
 
-To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-6, RUN-7. Changed on 2026-12-07: RUN-17 is dropped, because RUN-4 builds the renewal of the Run lease.
+To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-6, RUN-7. Changed on 2026-12-07: the first RUN-17 is dropped, because RUN-4 builds the renewal of the Run lease.
 
 ---
 
@@ -453,7 +453,7 @@ To enter. Parent: "Indexing Run and Rebuild in core". Label: `task`. Milestone: 
 
 ---
 
-# RUN-18: Show a failed Indexing Run in the state of each Source kind
+# RUN-17: Show a failed Indexing Run in the state of each Source kind
 
 When an Indexing Run ends as Failed, the last run snapshot still shows each Source kind that was reading as reading. A user who polls the run snapshot, for example through the progress bar of APP-4, cannot see from the Source kinds that the run has ended. The run snapshot has the state failed for a Source kind since the decision of 2026-11-30 (`use-cases.md`, row "Follow a run's progress"), but no doc says when `core` sets it.
 
@@ -479,4 +479,4 @@ Example: Project P holds the VCS Source `backend-git` and the ITS Source `web-is
 
 ---
 
-To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-4. New issue of 2026-12-07, from the review of pull request #13.
+To enter. Parent: "Indexing Run and Rebuild in core". Label: `feature`. Milestone: `v1.0`. Blocked by: RUN-4. New issue of 2026-12-07, from the review of pull request #13, first as RUN-18. Changed on 2026-12-14: the key is RUN-17, the key of the dropped issue.

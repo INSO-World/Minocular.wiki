@@ -1,4 +1,4 @@
-Drafts of the epic "Ship v1.0" and its issues, rewritten on 2026-12-02. Format: [`index.md`](./index.md), section "How to enter the issues".
+Drafts of the epic "Ship v1.0" and its issues, rewritten on 2026-12-02. Format: [`index.md`](index), section "How to enter the issues".
 
 ---
 

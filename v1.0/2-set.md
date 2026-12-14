@@ -1,4 +1,4 @@
-Drafts of the epic "Project setup for v1.0" and its issues, rewritten on 2026-12-02. Format: [`index.md`](./index.md), section "How to enter the issues".
+Drafts of the epic "Project setup for v1.0" and its issues, rewritten on 2026-12-02. Format: [`index.md`](index), section "How to enter the issues".
 
 ---
 
@@ -8,17 +8,17 @@ The first features of v1.0 need test repositories, chosen parity repositories an
 
 ## Done when
 
-- [ ] Each sub-issue and #17 are closed.
+- [ ] Each sub-issue is closed.
 
 ---
 
-To enter. Label: `epic`. Milestone: `v1.0`. Sub-issues: SET-2, SET-3, SET-4 and the existing #17. The keys SET-1 and SET-5 are no longer used. Existing GitHub issues:
+To enter. Label: `epic`. Milestone: `v1.0`. Sub-issues: SET-2, SET-3 and SET-4. The keys SET-1 and SET-5 are no longer used. The old issues and pull requests below are those of `uberroot4/binocular-backend-new`, the repository of the docs and the stubs before INSO-World/Minocular. Nobody works in it any more, so nobody enters, changes or closes an issue there: INSO-World/Minocular is its current version. INSO-World/Minocular started on 2026-11-27 with its own numbers, so its #10 and #17 name other items, and the wiki does not link the old repository. `uberroot4/binocular-backend-new` is not `binocular-backend-new` of INSO-World/Binocular, the Kotlin attempt that was aborted. Where the work of each old issue is now (2026-12-14):
 
-| Issue | What to do |
+| Old issue | Where its work is now |
 |---|---|
-| #17 "Make develop and main PR-only" | Make #17 a sub-issue of this epic. It owns the move to `INSO-World`, the rulesets, the labels, the issue templates and `CODEOWNERS`. Its milestones "M0–M5" become the one milestone `v1.0`; add the labels `epic` and `decision-needed`. Of its follow-up issues, A and B are done (pull request 23), C is SET-2 and D is DEC-2. #17 blocks no issue of v1.0, and no issue of v1.0 blocks #17. |
-| #20 "Define `core`-stub" | Done by the pull requests 25, 26 and 27. The part on `application.yaml` is APP-7, the rule for `META-INF/` is decided in `modules.md`, section "Configuration properties" (2026-11-30), and the rest is DEC-10 and DEC-16. A human closes #20. |
-| #10 "Open Todos" | "undecided/open in issues gießen" is the epic "Decisions that block v1.0". "Final check für die docs" is SET-4. "Check which skills can be taken from the pics project" has no v1.0 issue and stays in #10. |
+| 17 "Make develop and main PR-only" | The move to `INSO-World` is done. INSO-World/Minocular has the rulesets of `develop` and `main` with their required checks, the labels `epic`, `decision-needed`, `feature` and `task`, and the milestone `v1.0`, which replaces the milestones "M0–M5". The issue templates and `CODEOWNERS` do not exist yet; `kickoff.md`, Phase 5, holds them. Of the follow-up issues, A and B are done (pull request 23), C is SET-2 and D is DEC-2. |
+| 20 "Define `core`-stub" | Done by the pull requests 25, 26 and 27. The part on `application.yaml` is APP-7, the rule for `META-INF/` is decided in `modules.md`, section "Configuration properties" (2026-11-30), and the rest is DEC-10 and DEC-16. |
+| 10 "Open Todos" | "undecided/open in issues gießen" is the epic "Decisions that block v1.0". "Final check für die docs" is SET-4. "Check which skills can be taken from the pics project" has no issue in INSO-World/Minocular. |
 
 ---
 
@@ -47,7 +47,7 @@ The live tests of the GitHub and GitLab indexers need a repository with known co
 
 ---
 
-To enter. Parent: "Project setup for v1.0". Label: `task`. Milestone: `v1.0`. Blocked by: none. Replaces "Issue C" in the text of GitHub issue #17. First comment:
+To enter. Parent: "Project setup for v1.0". Label: `task`. Milestone: `v1.0`. Blocked by: none. Replaces "Issue C" in the text of issue 17 of `uberroot4/binocular-backend-new`. First comment:
 
 > Probe of 2026-11-30T16:42Z without a token, project `gitlab-org/gitlab-runner`: `GET /projects/:id/issues/:iid/notes`, `/resource_label_events`, `/resource_state_events`, `/resource_milestone_events`, `GET /projects/:id/labels` and `/milestones` answer HTTP 401. GraphQL answers `notes`, `labels` and `milestones` without a token.
 
@@ -81,7 +81,7 @@ To enter. Parent: "Project setup for v1.0". Label: `task`. Milestone: `v1.0`. Bl
 
 # SET-4: Remove stale and contradictory statements from the docs
 
-A new contributor trusts the docs. On 2026-11-30, three statements were stale or contradicted another doc. GitHub issue #10 asks for a final check of the docs before v1.0.
+A new contributor trusts the docs. On 2026-11-30, three statements were stale or contradicted another doc. Issue 10 ("Open Todos") of `uberroot4/binocular-backend-new` asks for a final check of the docs before v1.0.
 
 ## Done when
 

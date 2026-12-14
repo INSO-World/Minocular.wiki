@@ -1,6 +1,6 @@
 # Issues and epics of v1.0: Decisions that block v1.0
 
-Drafts of the epic "Decisions that block v1.0" and its issues, rewritten on 2026-12-02. Format: [`index.md`](./index.md), section "How to enter the issues". Every reference in this file is a one-liner, so the reader of an issue never has to look anything up in another file.
+Drafts of the epic "Decisions that block v1.0" and its issues, rewritten on 2026-12-02. Format: [`index.md`](index), section "How to enter the issues". Every reference in this file is a one-liner, so the reader of an issue never has to look anything up in another file.
 
 ---
 
@@ -117,7 +117,7 @@ The Index window is the date range a Project's indexed data covers, changed only
 
 ---
 
-To enter. Parent: "Decisions that block v1.0". Label: `decision-needed`. Milestone: `v1.0`. Needed before: step R2, the git step that indexes a repository with gix into SQLite and passes the parity tests of the git queries. Blocked by: none. Replaces "Issue D" in the text of GitHub issue #17 ("Make develop and main PR-only").
+To enter. Parent: "Decisions that block v1.0". Label: `decision-needed`. Milestone: `v1.0`. Needed before: step R2, the git step that indexes a repository with gix into SQLite and passes the parity tests of the git queries. Blocked by: none. Replaces "Issue D" in the text of issue 17 ("Make develop and main PR-only") of `uberroot4/binocular-backend-new`.
 
 ---
 
@@ -371,7 +371,7 @@ A secret comes from an environment variable through a placeholder. Spring owns `
 
 ---
 
-To enter. Parent: "Decisions that block v1.0". Label: `decision-needed`. Milestone: `v1.0`. Needed before: the first config class. Blocked by: none. The slice VCS-10 ("Answer three queries from an indexed git repository", the first end-to-end slice of the new backend) needs this decision. Covers item D5 of `docs/project/kickoff.md` (an example Project configuration with Sources and Ref selection, for `README.md`) and the open part of item D11 (the configuration conventions: the property namespace, the Project and Source shape, and what a profile means), and the open part of GitHub issue #20 ("Define `core`-stub"; its rest is done or moved to DEC-10 and DEC-16) and GitHub issue #10 ("Open Todos"; its "undecided/open in issues gießen" is this epic). First comment:
+To enter. Parent: "Decisions that block v1.0". Label: `decision-needed`. Milestone: `v1.0`. Needed before: the first config class. Blocked by: none. The slice VCS-10 ("Answer three queries from an indexed git repository", the first end-to-end slice of the new backend) needs this decision. Covers item D5 of `docs/project/kickoff.md` (an example Project configuration with Sources and Ref selection, for `README.md`) and the open part of item D11 (the configuration conventions: the property namespace, the Project and Source shape, and what a profile means), and the open part of the issues 20 ("Define `core`-stub"; its rest is done or moved to DEC-10 and DEC-16) and 10 ("Open Todos"; its "undecided/open in issues gießen" is this epic) of `uberroot4/binocular-backend-new`. First comment:
 
 > Not part of this question: the config classes, the metadata file and the one path of a setting. `docs/architecture/modules.md`, section "Configuration properties", settles them since 2026-11-30.
 

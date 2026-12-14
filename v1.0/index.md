@@ -1,21 +1,43 @@
 # Issues and epics of v1.0: index
 
-Drafts of 2026-11-30, rewritten on 2026-12-02 in the format of [`how-to-write-issues.md`](../how-to-write-issues.md), as files only. Nothing was created on GitHub. A human enters the issues ([`engineering-practices.md`](../../docs/project/engineering-practices.md), section "Workflow"). The drafts before the rewrite are in [`v1.0-before-rewrite`](../v1.0-before-rewrite/index.md).
+Drafts of 2026-11-30, rewritten on 2026-12-02 in the format of `how-to-write-issues.md`, as files only. Neither this wiki nor INSO-World/Minocular holds `how-to-write-issues.md`. A human enters the issues on GitHub ([`engineering-practices.md`](https://github.com/INSO-World/Minocular/blob/develop/docs/project/engineering-practices.md#workflow), section "Workflow"); section "Progress" lists the issues entered since 2026-12-09. The drafts before the rewrite are not published.
 
-10 epics group 121 issues: 17 decisions, 70 features and 34 tasks. The rewrite split three issues that had two results each: RUN-17 comes from RUN-4, STO-8 from STO-5, and SHIP-8 from SHIP-7. Decisions of the Product Owner (2026-11-30): the first end-to-end slice (VCS-10) comes first, and the DEC issues stay open until they are refined.
+10 epics group 121 issues: 17 decisions, 70 features and 34 tasks. The rewrite split three issues that had two results each: STO-8 comes from STO-5, SHIP-8 from SHIP-7, and the first RUN-17 from RUN-4. On 2026-12-07, pull request #13 built the first RUN-17 in RUN-4; the key RUN-17 now names the new issue "Show a failed Indexing Run in the state of each Source kind", first drafted as RUN-18. Decisions of the Product Owner (2026-11-30): the first end-to-end slice (VCS-10) comes first, and the DEC issues stay open until they are refined.
+
+Names of the repositories: the old backend is `binocular-backend` of INSO-World/Binocular. The Kotlin attempt, `binocular-backend-new` of INSO-World/Binocular, was aborted. `uberroot4/binocular-backend-new` held the docs and the stubs before INSO-World/Minocular and is not used any more. INSO-World/Minocular is the current repository.
 
 | File | Epic | Issues | Of these, without an open decision |
 |---|---|---|---|
-| [`1-dec.md`](./1-dec.md) | Decisions that block v1.0 | 17 | decisions |
-| [`2-set.md`](./2-set.md) | Project setup for v1.0 | 3 and the existing #17 | 3 |
-| [`3-leg.md`](./3-leg.md) | Legacy mount and parity | 22 | 14 |
-| [`4-run.md`](./4-run.md) | Indexing Run and Rebuild in core | 17 | 11 |
-| [`5-sto.md`](./5-sto.md) | SQLite store | 8 | 1 |
-| [`6-app.md`](./6-app.md) | Configuration, wiring and CLI | 11 | 4 |
-| [`7-vcs.md`](./7-vcs.md) | Step R2: git | 18 | 9 |
-| [`8-its.md`](./8-its.md) | Step R3: ITS of GitHub and GitLab | 15 | 13 |
-| [`9-cis.md`](./9-cis.md) | Step R4: CI of GitHub and GitLab | 3 | 0 |
-| [`10-ship.md`](./10-ship.md) | Ship v1.0 | 7 | 1 |
+| [`1-dec.md`](1-dec) | Decisions that block v1.0 | 17 | decisions |
+| [`2-set.md`](2-set) | Project setup for v1.0 | 3 | 3 |
+| [`3-leg.md`](3-leg) | Legacy mount and parity | 22 | 14 |
+| [`4-run.md`](4-run) | Indexing Run and Rebuild in core | 17 | 11 |
+| [`5-sto.md`](5-sto) | SQLite store | 8 | 1 |
+| [`6-app.md`](6-app) | Configuration, wiring and CLI | 11 | 4 |
+| [`7-vcs.md`](7-vcs) | Step R2: git | 18 | 9 |
+| [`8-its.md`](8-its) | Step R3: ITS of GitHub and GitLab | 15 | 13 |
+| [`9-cis.md`](9-cis) | Step R4: CI of GitHub and GitLab | 3 | 0 |
+| [`10-ship.md`](10-ship) | Ship v1.0 | 7 | 1 |
+
+## Progress
+
+The state on GitHub on 2026-12-14. An issue that this table does not list is not entered yet. No DEC issue is entered. Closed: 2 of the 104 issues that are no decision.
+
+| Key | GitHub | State |
+|---|---|---|
+| Epic "Legacy mount and parity" | #1 | open |
+| LEG-1 | #2 | open |
+| LEG-2 | #3 | open; pull request #18 is open |
+| LEG-14 | #4 | open |
+| Epic "Indexing Run and Rebuild in core" | #5 | open |
+| RUN-1 | #6 | closed on 2026-12-09; pull request #14 |
+| RUN-4 | #7 | closed on 2026-12-09; pull request #13 |
+| RUN-6 | #19 | open; not yet a sub-issue of #5 |
+| RUN-11 | #8 | closed on 2026-12-14; pull request #15 |
+| Epic "Step R2: git" | #9 | open |
+| VCS-1 | #10 | open |
+| VCS-9 | #11 | open |
+| VCS-14 | #12 | open |
 
 ## Who starts with what
 
@@ -61,7 +83,7 @@ Only LEG-2 and VCS-1 of these matter while the decisions are open. The joins of 
 
 ## Which decision to refine first
 
-The slice VCS-10 needs 32 issues: DEC-3, DEC-10, LEG-1, LEG-2, RUN-2, RUN-4, STO-1, APP-3, APP-7, VCS-1, VCS-14, LEG-3, LEG-4, LEG-5, RUN-1, RUN-3, RUN-6, RUN-7, RUN-17, APP-1, VCS-2, VCS-3, LEG-20, RUN-13, RUN-14, STO-2, LEG-6, STO-3, STO-5, APP-9, STO-4, APP-2. Among them are only the decisions DEC-3 and DEC-10. Every other DEC issue can wait until the slice works. No DEC issue blocks another DEC issue.
+The slice VCS-10 needs 31 issues: DEC-3, DEC-10, LEG-1, LEG-2, RUN-2, RUN-4, STO-1, APP-3, APP-7, VCS-1, VCS-14, LEG-3, LEG-4, LEG-5, RUN-1, RUN-3, RUN-6, RUN-7, APP-1, VCS-2, VCS-3, LEG-20, RUN-13, RUN-14, STO-2, LEG-6, STO-3, STO-5, APP-9, STO-4, APP-2. Among them are only the decisions DEC-3 and DEC-10. Every other DEC issue can wait until the slice works. No DEC issue blocks another DEC issue.
 
 | Decision | Title | Directly blocks | Issues held up in total | Waits for nothing else than this decision |
 |---|---|---|---|---|
@@ -99,11 +121,11 @@ The other sentences of a paragraph "To enter." are notes for the person who ente
 
 "Blocked by" is complete: a blocker that is not listed there does not exist, and a key in the body is a hand-over and no blocker. A blocker of a blocker is not repeated. Two issues that touch one feature without a need are not blockers of each other.
 
-1. Create the milestone `v1.0` and the labels `epic`, `decision-needed`, `feature` and `task`. One milestone replaces "M0–M5" of `kickoff.md`, Phase 5, and of #17.
+1. Create the milestone `v1.0` and the labels `epic`, `decision-needed`, `feature` and `task`. One milestone replaces "M0–M5" of `kickoff.md`, Phase 5, and of the old issue 17.
 2. Create the 10 epics, then the issues as their sub-issues. Create the issues in the order of the column "Wave" of the table below: then each blocker has its number before the issue that it blocks. Keep the key in the title, so that a reference to a key stays readable.
-3. Set the native relation "blocked by" from "Blocked by". There are 214 relations. No epic blocks an issue, and no issue blocks an epic. A human closes an epic when each of its sub-issues is closed and each point of "Done when" holds.
+3. Set the native relation "blocked by" from "Blocked by". There are 211 relations. No epic blocks an issue, and no issue blocks an epic. A human closes an epic when each of its sub-issues is closed and each point of "Done when" holds.
 4. Post the first comment of each issue that has one.
-5. Existing issues: see the table in the paragraph "To enter." of the epic in [`2-set.md`](./2-set.md).
+5. Existing issues: see the table in the paragraph "To enter." of the epic in [`2-set.md`](2-set). An old issue, such as the old issue 17, is an issue of `uberroot4/binocular-backend-new`, the repository of the docs and the stubs before INSO-World/Minocular. Nobody works in it any more, so nobody enters, changes or closes an issue there: INSO-World/Minocular is its current version. The table in [`2-set.md`](2-set) says where the work of each old issue is now.
 6. The keys PAR-1 to PAR-6, VCS-11, VCS-12, ITS-13, ITS-14, CIS-3 and SHIP-1 of the first draft, and the keys SET-1 and SET-5, are no longer used. The docs hold the content of SET-5 since 2026-12-01. The workflow `docs.yml` does the work of SET-1 since 2026-12-01.
 
 ## All issues
@@ -158,7 +180,7 @@ The other sentences of a paragraph "To enter." are notes for the person who ente
 | RUN-2 | Compute the Current state from the Facts with the Attribute mappings | task | 1 | none | RUN-7, RUN-12 | none |
 | RUN-3 | Derive Observed facts and "present, no" | task | 2 | LEG-2 | RUN-13 | none |
 | RUN-4 | Run an Indexing Run from its begin to its end | feature | 1 | none | RUN-6, RUN-17 | none |
-| RUN-5 | Handle the Call outcomes | feature | 3 | RUN-6, RUN-17, DEC-8 | ITS-15, ITS-17 | DEC-8 |
+| RUN-5 | Handle the Call outcomes | feature | 3 | RUN-6, DEC-8 | ITS-15, ITS-17 | DEC-8 |
 | RUN-6 | Cancel an Indexing Run | feature | 2 | RUN-4 | RUN-5, RUN-13, RUN-14, APP-9 | none |
 | RUN-7 | Rebuild the projections on their own | feature | 2 | RUN-2 | RUN-14, RUN-15, APP-11 | none |
 | RUN-8 | Compute the Links and the Mentions | feature | 2 | LEG-2 | RUN-15 | none |
@@ -166,11 +188,11 @@ The other sentences of a paragraph "To enter." are notes for the person who ente
 | RUN-10 | Run incrementally from the Checkpoints | feature | 4 | APP-3, RUN-13, DEC-2 | SHIP-7 | DEC-2 |
 | RUN-11 | Test the connection of a Source | feature | 1 | none | APP-6 | none |
 | RUN-12 | Pick the value when two Facts compete | task | 2 | RUN-2, DEC-15 | ITS-15, ITS-17 | DEC-15 |
-| RUN-13 | Append Observed facts and "present, no" in an Indexing Run | feature | 3 | RUN-3, RUN-6, RUN-17 | RUN-9, RUN-10, VCS-10 | none |
-| RUN-14 | Rebuild at the end of an Indexing Run | feature | 3 | RUN-6, RUN-7, RUN-17 | VCS-10 | none |
+| RUN-13 | Append Observed facts and "present, no" in an Indexing Run | feature | 3 | RUN-3, RUN-6 | RUN-9, RUN-10, VCS-10 | none |
+| RUN-14 | Rebuild at the end of an Indexing Run | feature | 3 | RUN-6, RUN-7 | VCS-10 | none |
 | RUN-15 | Rebuild the Links and the Mentions | feature | 3 | RUN-7, RUN-8 | VCS-18, ITS-15, ITS-17 | none |
 | RUN-16 | Add the skipped items, the totals and the token user to the types of core | task | 2 | DEC-17 | RUN-9, APP-10, VCS-19 | DEC-17 |
-| RUN-17 | End an Indexing Run safely after a failure | feature | 2 | RUN-4 | RUN-5, RUN-13, RUN-14 | none |
+| RUN-17 | Show a failed Indexing Run in the state of each Source kind | feature | 2 | RUN-4 | none | none |
 | STO-1 | Store the Indexing Runs, the Run leases and the run snapshots | feature | 1 | none | STO-2 | none |
 | STO-2 | Append Facts, Commit stubs, Blobs and Checkpoints | feature | 3 | STO-1, RUN-1 | STO-3, STO-5, STO-8, APP-9 | DEC-3 |
 | STO-3 | Write the projections of a Rebuild in chunks | feature | 4 | STO-2 | STO-4, STO-6, STO-7 | DEC-3 |

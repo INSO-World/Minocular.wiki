@@ -1,4 +1,4 @@
-Drafts of the epic "Step R4: CI of GitHub and GitLab" and its issues, rewritten on 2026-12-02. Format: [`index.md`](./index.md), section "How to enter the issues".
+Drafts of the epic "Step R4: CI of GitHub and GitLab" and its issues, rewritten on 2026-12-02. Format: [`index.md`](index), section "How to enter the issues".
 
 ---
 

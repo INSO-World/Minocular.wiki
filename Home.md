@@ -4,7 +4,7 @@ Welcome to the Minocular wiki!
 
 ### v1.0: issues and epics
 
-[Overview](index): the epics, who starts with what, and which decision to refine first.
+[Overview](index): the epics, the progress on GitHub, who starts with what, and which decision to refine first.
 
 | # | Epic | Issues |
 |---|---|---|

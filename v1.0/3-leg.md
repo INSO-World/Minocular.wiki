@@ -1,4 +1,4 @@
-Drafts of the epic "Legacy mount and parity" and its issues, rewritten on 2026-12-02. Format: [`index.md`](./index.md), section "How to enter the issues".
+Drafts of the epic "Legacy mount and parity" and its issues, rewritten on 2026-12-02 and changed on 2026-12-14 for the progress on GitHub. Format: [`index.md`](index), section "How to enter the issues".
 
 ---
 
@@ -14,7 +14,7 @@ Drafts of the epic "Legacy mount and parity" and its issues, rewritten on 2026-1
 
 ---
 
-To enter. Label: `epic`. Milestone: `v1.0`. Sub-issues: LEG-1 to LEG-22. The epic blocks no issue. First comment:
+Entered as #1. Sub-issues: LEG-1 to LEG-22. The epic blocks no issue. First comment:
 
 > The 23 queries, counted on 2026-11-30 at commit `33b4fa97d` (2026-10-13) of `INSO-World/Binocular`, directory `binocular-frontend-new/src/plugins/dataPlugins/binocularBackend/src/collections`. `general.ts` sends no query.
 >
@@ -52,7 +52,7 @@ The Legacy mount answers the queries of one fixed version of the frontend (const
 
 ---
 
-To enter. Parent: "Legacy mount and parity". Label: `task`. Milestone: `v1.0`. Blocked by: none. First comment:
+Entered as #2. Blocked by: none. First comment:
 
 > The exemption list holds all 23 queries at first. Each issue that answers a query removes the query from the list.
 
@@ -84,7 +84,7 @@ To enter. Parent: "Legacy mount and parity". Label: `task`. Milestone: `v1.0`. B
 
 ---
 
-To enter. Parent: "Legacy mount and parity". Label: `task`. Milestone: `v1.0`. Blocked by: none. First comment:
+Entered as #3. Blocked by: none. Pull request #18 is open. First comment:
 
 > The 23 queries read these attributes, and the classes of `core` do not have them yet:
 >
@@ -447,7 +447,7 @@ Each parity test compares the answer of the new backend with the answer of the o
 
 ---
 
-To enter. Parent: "Legacy mount and parity". Label: `task`. Milestone: `v1.0`. Blocked by: none.
+Entered as #4. Blocked by: none.
 
 ---
 

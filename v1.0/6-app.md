@@ -1,4 +1,4 @@
-Drafts of the epic "Configuration, wiring and CLI" and its issues, rewritten on 2026-12-10 for RUN-11 (issue #8). Format: [`index.md`](./index.md), section "How to enter the issues".
+Drafts of the epic "Configuration, wiring and CLI" and its issues, rewritten on 2026-12-10 for RUN-11 (issue #8). Format: [`index.md`](index), section "How to enter the issues".
 
 ---
 
@@ -244,7 +244,7 @@ To enter. Parent: "Configuration, wiring and CLI". Label: `task`. Milestone: `v1
 > - The process ends within 10 s after `docker compose stop`, and no file holds a token.
 > - `.dockerignore` leaves out `.git`, `target`, `.idea`, `.run` and `issue-drafts`.
 > - The base images are pinned by digest, and Renovate updates them.
-> - The section "Run" of the root `README.md` names `docker compose up --build`, and the list of required checks in GitHub issue #17 gains the CI job.
+> - The section "Run" of the root `README.md` names `docker compose up --build`, and the required checks of the rulesets of `develop` and `main` gain the CI job.
 
 ---
 

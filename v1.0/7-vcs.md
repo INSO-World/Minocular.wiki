@@ -1,4 +1,4 @@
-Drafts of the epic "Step R2: git" and its issues, rewritten on 2026-12-02. Format: [`index.md`](./index.md), section "How to enter the issues".
+Drafts of the epic "Step R2: git" and its issues, rewritten on 2026-12-02 and changed on 2026-12-14 for the progress on GitHub. Format: [`index.md`](index), section "How to enter the issues".
 
 ---
 
@@ -14,7 +14,7 @@ The new backend reads, stores and computes the git data that the Legacy mount se
 
 ---
 
-To enter. Label: `epic`. Milestone: `v1.0`. Sub-issues: VCS-1 to VCS-10 and VCS-13 to VCS-20. The keys VCS-11 and VCS-12 are no longer used. The epic blocks no issue.
+Entered as #9. Sub-issues: VCS-1 to VCS-10 and VCS-13 to VCS-20. The keys VCS-11 and VCS-12 are no longer used. The epic blocks no issue.
 
 ---
 
@@ -41,7 +41,7 @@ The git indexer reads repositories with gix, a Rust library, through UniFFI. `in
 
 ---
 
-To enter. Parent: "Step R2: git". Label: `task`. Milestone: `v1.0`. Blocked by: none.
+Entered as #10. Blocked by: none.
 
 ---
 
@@ -272,7 +272,7 @@ Ownership shows which Commit last changed each line of a file. Compute it from t
 
 ---
 
-To enter. Parent: "Step R2: git". Label: `feature`. Milestone: `v1.0`. Blocked by: none. The open question about the blame of gix stays in constraint C12. First comment:
+Entered as #11. Blocked by: none. The open question about the blame of gix stays in constraint C12. First comment:
 
 > Proposal for `vcs.md`: the Ownership of a File change reads the Ownership of the previous File change of the file. A touched File change then recomputes every later File change of the file.
 
@@ -354,7 +354,7 @@ The git tests need a repository that is identical on every computer. A real repo
 
 ---
 
-To enter. Parent: "Step R2: git". Label: `task`. Milestone: `v1.0`. Blocked by: none.
+Entered as #12. Blocked by: none.
 
 ---
 
