@@ -293,6 +293,12 @@ A full run of a large GitHub repository takes hours. An incremental run reads on
 - [ ] A Ref that a force-push moved gets a new Ref Fact, and the Walk starts at the new head.
 - [ ] An incremental run appends no `present, no`.
 - [ ] `index` has the flag of DEC-2 that selects the Run mode.
+- [ ] A Cancellation stops a run that walks Refs without a new Commit before the Walk of the next Ref.
+- [ ] A run that walks Refs without a new Commit for more than 2 min keeps its Run lease.
+
+`core` learns of a Cancellation and renews the Run lease only in an update of the run snapshot, and sends no update after it appends the Checkpoint of a Ref (`StartIndexingRunUseCase.walk`, found in the review of #19). In an incremental run, the Walk of a Ref without a new Commit returns no batch, so many Refs can follow each other without an update.
+
+Undecided: whether `core` sends an update after each append of a Checkpoint, which adds one store call for each Ref, or only once a set time has passed since the last update.
 
 ## Not included
 
